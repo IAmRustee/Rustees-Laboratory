@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Test Pack | test experimental stuff for RGT before integration",
+    "min_format": [69,0],
+    "max_format": 93
+  }
+}
